@@ -4,6 +4,7 @@ import Predictor from './pages/Predictor'
 import History from './pages/History'
 import About from './pages/About'
 
+
 function App() {
   return (
     <Routes>
@@ -11,6 +12,8 @@ function App() {
       <Route path="/predict" element={<Predictor />} />
       <Route path="/history" element={<History />} />
       <Route path="/about" element={<About />} />
+  
+
     </Routes>
   )
 }

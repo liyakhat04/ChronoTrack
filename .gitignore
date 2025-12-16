@@ -41,4 +41,16 @@ build/
 .next/
 *.log
 .DS_Store
+venv/
+.venv/
+__pycache__/
+*.pyc
+node_modules/
+.ipynb_checkpoints/
+.env
+.DS_Store
+data/
+datasets/
+*.log
+
 
